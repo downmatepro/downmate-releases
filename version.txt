@@ -1,2 +1,2 @@
-1.0.2
+1.0.3
 https://github.com/downmatepro/downmate-releases/releases/latest/download/app-release.apk
